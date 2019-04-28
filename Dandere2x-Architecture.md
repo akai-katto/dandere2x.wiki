@@ -57,7 +57,7 @@ Whereas Dandere2x C++ does the cost-intensive functions, such as matching blocks
 
 ## General Description
 
-The cost of intensive functions within Dandere2x happen within the C++ module. Matching blocks, performing corrections are very intensive tasks, and thus needs to be done in a more cost-sensitive language than Python.
+The cost of intensive functions within Dandere2x happen within the C++ module. Matching blocks, performing corrections are very intensive tasks, and thus needs to be done in a more cost-sensitive language than Python. It's worth noting that only image PROCESSING happens within c++, no saving of image files occur here. 
 
 ## Major Tasks of Dandere2x C++
 
