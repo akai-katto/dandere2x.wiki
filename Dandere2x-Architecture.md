@@ -2,11 +2,11 @@ Dandere2x is essentially a very primate compression algorithm built around diffe
 
 ## Normal Compression vs Waifu2x Compression
 
-While Dandere2x is a compression algorithm for Waifu2x, it differs in many ways due to undesired restrictions
+While Dandere2x is a compression algorithm for Waifu2x, it differs in many ways due to undesired restrictions.
 
 ### Compression (Codecs such a 265 or AV1)
 
-- Bandwidth / space is limited
+- Bandwidth/space is limited
 
 - Encoding time not as relevant 
 
@@ -16,7 +16,7 @@ While Dandere2x is a compression algorithm for Waifu2x, it differs in many ways 
 
 ### Waifu2x Optimization (Dandere2x) 
 
-- Bandwidth / space is not limited
+- Bandwidth/space is not limited
 
 - Encoding / Processing time must be faster than strictly using waifu2x
 
@@ -35,7 +35,7 @@ While Dandere2x is a compression algorithm for Waifu2x, it differs in many ways 
 
 Dandere2x - python is much simpler to operate than Dandere2xC++.
 
-Where as Dandere2x C++ does the cost intensive functions, such as matching blocks and preforming corrections, Dandere2x Python is a software that does all the other managing, such as stitching images together, saving images, extracting files, etc.
+Whereas Dandere2x C++ does the cost-intensive functions, such as matching blocks and performing corrections, Dandere2x Python is a software that does all the other managing, such as stitching images together, saving images, extracting files, etc.
 
 ## Major Tasks of Dandere2x Python
 
@@ -57,7 +57,7 @@ Where as Dandere2x C++ does the cost intensive functions, such as matching block
 
 ## General Description
 
-The cost intensive functions within Dandere2x happen within the C++ module. Matching blocks, preforming corrections are very intensive tasks, and thus needs to be done in a more cost-sensitive language than Python.
+The cost of intensive functions within Dandere2x happen within the C++ module. Matching blocks, performing corrections are very intensive tasks, and thus needs to be done in a more cost-sensitive language than Python.
 
 ## Major Tasks of Dandere2x C++
 
