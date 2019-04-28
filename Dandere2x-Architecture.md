@@ -2,6 +2,8 @@ Dandere2x is essentially a very primate compression algorithm built around diffe
 
 ## Normal Compression vs Waifu2x Compression
 
+While Dandere2x is a compression algorithm for Waifu2x, it differs in many ways due to undesired restrictions
+
 ### Compression (Codecs such a 265 or AV1)
 
 - Bandwidth / space is limited
