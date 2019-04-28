@@ -10,7 +10,7 @@ Dandere2x is essentially a very primate compression algorithm built around diffe
 
 - Any sized blocks
 
-- Perfect information
+- Perfect information, we have access to every piece of information within a video. 
 
 ### Waifu2x Optimization (Dandere2x) 
 
