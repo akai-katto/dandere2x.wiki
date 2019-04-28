@@ -8,11 +8,20 @@ Dandere2x is essentially a very primate compression algorithm built around diffe
 
 - Encoding time not as relevant 
 
+- Any sized blocks
+
+- Perfect information
+
 ### Waifu2x Optimization (Dandere2x) 
 
 - Bandwidth / space is not limited
 
 - Encoding / Processing time must be faster than strictly using waifu2x
+
+- Block size capped due to how Waifu2x was trained
+
+- Non-perfect information, Waifu2x affects blocks after being processed, so the final 
+  image is unknown until it's produced.
 
 
 
