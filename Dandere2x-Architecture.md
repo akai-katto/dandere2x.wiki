@@ -73,9 +73,9 @@ The cost of intensive functions within Dandere2x happen within the C++ module. M
 
 
 
-## Run-time Description
+# Run-time Description
 
-### Driver.h
+## Driver.h
 
 Most of the stuff happens within Driver.h. The goal of driver is
 
@@ -105,6 +105,34 @@ If we're resuming a Dandere2xCpp run, at the resume case, we just treat the file
 
 
 4) If the image is good enough to be accepted, save the vectors to a text file. Assign the next image as the current image, and preform the next iteration of the loop. 
+
+
+## PFrame.h
+
+PFrame accepts image1 and image2, and after is called, modifies the contents of image2. The goal of PFrame is to best create image2 using parts of image1.
+
+
+#### void run()
+
+1) First we check if the PSNR between the two images is acceptable. Generally, if the PSNR is really low (meaning bad), then it's not worth trying to conduct a block match on.
+
+2) If the PSNR is acceptable, conduct a block match on every block in frame2, looking for the best block within frame1.
+
+3) If the block is acceptable, add it to the list of matched blocks.
+
+4) Count how many blocks did not get matched. If we're missing a lot of blocks, (which means we have to redraw those blocks), if those missing blocks are too high, simply redraw the image, rather than trying to piece it together.
+
+5) Draw over image2 using the blocks matched in image1.
+
+#### void save()
+
+
+1) What we need to save is a) The list of vectors matching the blocks, b) The blocks that never found a match in frame1. 
+
+
+2) Call 'Difference.h' 
+
+
 
 
 
