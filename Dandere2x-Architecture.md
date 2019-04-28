@@ -29,7 +29,7 @@ While Dandere2x is a compression algorithm for Waifu2x, it differs in many ways 
 
 
 
-# Dandere2x - Python
+# Dandere2x Architecture - Python
 
 ## General Description
 
@@ -39,11 +39,9 @@ Where as Dandere2x C++ does the cost intensive functions, such as matching block
 
 ## Major Tasks of Dandere2x Python
 
-- Extract frames using FFMPEg
+- Starting subtasks, such as FFMPEG to extract frames, Waifu2x-Caffe, or Dandere2xCpp
 
-- Create folders during runtime
-
-- Run Waifu2xCaffe / Waifu2xConv on a loop until runtime is finished
+- Create folders
 
 - Parse User inputs
 
@@ -55,10 +53,7 @@ Where as Dandere2x C++ does the cost intensive functions, such as matching block
 
 
 
-
-
-
-# Dandere2x - C++
+# Dandere2x Architecture - C++
 
 ## General Description
 
