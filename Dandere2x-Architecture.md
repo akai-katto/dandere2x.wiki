@@ -130,7 +130,14 @@ PFrame accepts image1 and image2, and after is called, modifies the contents of 
 1) What we need to save is a) The list of vectors matching the blocks, b) The blocks that never found a match in frame1. 
 
 
-2) Call 'Difference.h' 
+2) Call 'Difference.h', which will compute the location of the missing blocks, and put them into a series of vectors for Dandere2x Python to use.
+
+
+## Differences.h 
+
+If we can create image2 using parts of image1, we need to know what parts DID not get matched. For example, the missing parts in this image are black: https://i.imgur.com/9Lo3AnY.jpg
+
+Differences seeks to identify these missing parts, and create a series of vectors into this: https://i.imgur.com/WwAwkz9.jpg
 
 
 
