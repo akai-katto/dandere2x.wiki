@@ -53,7 +53,7 @@ Where as Dandere2x C++ does the cost intensive functions, such as matching block
 
 The cost intensive functions within Dandere2x happen within the C++ module. Matching blocks, preforming corrections are very intensive tasks, and thus needs to be done in a more cost-sensitive language than Python.
 
-## Major Tasks of Dandere2x Python
+## Major Tasks of Dandere2x C++
 
 - Create vectors matching blocks between two images for Dandere2x - Python to use
 
