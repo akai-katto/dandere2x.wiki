@@ -26,10 +26,36 @@ Dandere2x - python is much simpler to operate than Dandere2xC++.
 
 Where as Dandere2x C++ does the cost intensive functions, such as matching blocks and preforming corrections, Dandere2x Python is a software that does all the other managing, such as stitching images together, saving images, extracting files, etc.
 
+## Major Tasks of Dandere2x Python
+
+- Extract frames using FFMPEg
+
+- Create folders during runtime
+
+- Run Waifu2xCaffe / Waifu2xConv on a loop until runtime is finished
+
+- Parse User inputs
+
+- Create images using the vectors produced by Dandere2xCpp
+
+- Merge images together using upscaled images and vectors produced by Dandere2xCpp
+
+- Saving images
+
+
+
+
+
 
 # Dandere2x - C++
 
 ## General Description
 
 The cost intensive functions within Dandere2x happen within the C++ module. Matching blocks, preforming corrections are very intensive tasks, and thus needs to be done in a more cost-sensitive language than Python.
+
+## Major Tasks of Dandere2x Python
+
+- Create vectors matching blocks between two images for Dandere2x - Python to use
+
+- Create correction vectors fixing images for D2x-Python to use. 
 
