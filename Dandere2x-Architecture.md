@@ -65,3 +65,46 @@ The cost of intensive functions within Dandere2x happen within the C++ module. M
 
 - Create correction vectors fixing images for D2x-Python to use. 
 
+### To Do list for Dandere2x C++
+
+- Add sub processing to speed up image processing times. Right now it's single core and very slow
+
+- Add a testing class to debug images
+
+
+
+## Run-time Description
+
+### Driver.h
+
+Most of the stuff happens within Driver.h. The goal of driver is
+
+1) Handle the resume case (if the run-type is a resume, specifically change the files needed to resume)
+
+2) Create a series of vectors for every image in a video
+
+
+#### Resume Case
+
+If we're resuming a Dandere2xCpp run, at the resume case, we just treat the file as a 'P' frame, meaning everything will get redrawn. Essentially, it's like starting a new run, except the resume frame is the first image.
+
+
+#### Nested For Loop
+
+0) Load the next image 
+
+1) Create a series of strings that will be the output files for whatever is produced.
+
+2) Process the image using 'PFrame' and 'Corrections' (see these specific documentation), thus creating a series of vectors in the form of a text file .
+
+3) Check if the created image using 'PFrame' and 'Corrections' meets the minimum MSE requirement.
+
+3.1) If the image is too good, decrease the tolerance 
+
+3.2) If the image is too bad, increase the tolerance, and recompute the current frame.
+
+
+4) If the image is good enough to be accepted, save the vectors to a text file. Assign the next image as the current image, and preform the next iteration of the loop. 
+
+
+
