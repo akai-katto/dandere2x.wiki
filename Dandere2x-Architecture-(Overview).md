@@ -51,5 +51,21 @@ Whereas Dandere2x C++ does the cost-intensive functions, such as matching blocks
 
 - Saving images
 
+# Dandere2x Architecture (Overview) - C++
 
+## General Description
+
+The cost of intensive functions within Dandere2x happen within the C++ module. Matching blocks, performing corrections are very intensive tasks, and thus needs to be done in a more cost-sensitive language than Python. It's worth noting that only image PROCESSING happens within c++, no saving of image files occur here. 
+
+## Major Tasks of Dandere2x C++
+
+- Create vectors matching blocks between two images for Dandere2x - Python to use
+
+- Create correction vectors fixing images for D2x-Python to use. 
+
+### To Do list for Dandere2x C++
+
+- Add sub processing to speed up image processing times. Right now it's single core and very slow
+
+- Add a testing class to debug images
 
