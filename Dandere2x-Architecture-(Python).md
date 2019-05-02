@@ -14,6 +14,6 @@ There's a problems of treating a numpy array like a normal image.
 
 - Copying blocks using FOR loops is incredibly slow. Much faster to use the copy_from(..) method.
 
-- image[x][y] is actually image [y][x] : \
+- Accessing a pixel at (x,y) image[x][y] is actually image[y][x] : \
 
 
