@@ -1,1 +1,19 @@
 ## Frame.py
+
+
+### General Description
+
+
+Dandere2x requires speed, something PIL-Image struggled with. Unfortunately, I decided to resort to using the numpy library, which is very fast, to handle image processing.
+
+### Motivation
+
+
+There's a problems of treating a numpy array like a normal image.
+
+
+- Copying blocks using FOR loops is incredibly slow. Much faster to use the copy_from(..) method.
+
+- image[x][y] is actually image [y][x] : \
+
+
