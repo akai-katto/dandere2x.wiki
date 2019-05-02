@@ -135,9 +135,30 @@ PFrame accepts image1 and image2, and after is called, modifies the contents of 
 
 ## Differences.h 
 
-If we can create image2 using parts of image1, we need to know what parts DID not get matched. For example, the missing parts in this image are black: https://i.imgur.com/9Lo3AnY.jpg
+(This is legacy code for me right now, I want to re-write it in the future)
+
+If we can create image2 using parts of image1, we need to know what parts did **NOT** get matched. For example, the missing parts in this image are black: https://i.imgur.com/9Lo3AnY.jpg
 
 Differences seeks to identify these missing parts, and create a series of vectors into this: https://i.imgur.com/WwAwkz9.jpg
+
+
+We do this by
+
+a) Creating a fake,empty image (we use booleans for speed)
+
+b) Using the vectors, drawing 'true' over all the pixels that did get matched
+
+c) All the pixels in the image that remain are 'false', i.e ones did not get drawn.
+
+Once we know all the missing pixels, we can roughly determine the size of the 'differences' image, i.e the image that will be used to fill in the missing gaps. 
+
+We do this by putting all the blocks into 'Difference Blocks'
+
+
+## DifferenceBlocks.h
+
+The name is pretty boring. It's blocks produced by differences.
+
 
 
 
