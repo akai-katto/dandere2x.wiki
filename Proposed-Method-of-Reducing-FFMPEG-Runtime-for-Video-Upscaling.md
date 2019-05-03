@@ -13,9 +13,9 @@ Rather than encoding a video all in one go, have FFMPEG compress the frames duri
 
 ## Advantages
 
-- Faster overall runtime (for GPU users) as much of AI super-scaling is waiting for the GPU to compute a frame. 
+- Faster overall runtime (for GPU users) as much of AI super-scaling is waiting for the GPU to process a frame, the downtime can be spent by the CPU processing the frames.  
 
-- (optional )A decrease in hard-drive usage during runtime, as once a set of 240 frames is compressed into a video, the raw frames *can* be deleted.
+- (optional ) A decrease in hard-drive usage during runtime, as once a set of 240 frames is compressed into a video, the processed frames *can* be deleted.
 
 
 ## Disadvantages
