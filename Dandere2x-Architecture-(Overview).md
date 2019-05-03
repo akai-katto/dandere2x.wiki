@@ -33,35 +33,34 @@ While Dandere2x is a compression algorithm for Waifu2x, it differs in many ways 
 
 ## General Description
 
-Dandere2x - python is much simpler to operate than Dandere2xC++.
+Dandere2x - Python (D2xPython) 
 
-Whereas Dandere2x C++ does the cost-intensive functions, such as matching blocks and performing corrections, Dandere2x Python is a software that does all the other managing, such as stitching images together, saving images, extracting files, etc.
+D2xPython does most of the image handling in the Dandere2x algorithm. From managing / deleting files, starting processes, to saving information, D2xPython operates as the main control mechanism. 
+
 
 ## Major Tasks of Dandere2x Python
 
-- Starting subtasks, such as FFMPEG to extract frames, Waifu2x-Caffe, or Dandere2xCpp
+- Starting subtasks, such as FFMPEG to extract frames, Waifu2x-Caffe to upscale a folder, or Dandere2xCpp to create vectors.
 
 - Create folders
 
 - Parse User inputs
 
-- Create images using the vectors produced by Dandere2xCpp
-
-- Merge images together using upscaled images and vectors produced by Dandere2xCpp
+- Uses vectors produced by D2xCpp to create finished frames
 
 - Saving images
 
-# Dandere2x Architecture (Overview) - C++
+# Dandere2x Architecture (Overview) - C++ (D2xCpp)
 
 ## General Description
 
-The cost of intensive functions within Dandere2x happen within the C++ module. Matching blocks, performing corrections are very intensive tasks, and thus needs to be done in a more cost-sensitive language than Python. It's worth noting that only image PROCESSING happens within c++, no saving of image files occur here. 
+The cost of intensive functions within Dandere2x happen within the C++ module. Tasks like matching blocks are performing corrections are cost intensive tasks, and thus needs to be done in a more effecient than Python. It's worth noting that D2xCpp only creates vectors -  no saving of image files occur here. 
 
 ## Major Tasks of Dandere2x C++
 
-- Create vectors matching blocks between two images for Dandere2x - Python to use
+- Create vectors matching blocks between two images for D2xPython to use.
 
-- Create correction vectors fixing images for D2x-Python to use. 
+- Create correction vectors for D2x-Python to use. 
 
 ### To Do list for Dandere2x C++
 
