@@ -22,10 +22,6 @@ There's a problems of treating a numpy array like a normal image.
 
 ## def create_bleeded_image(self, bleed):
 
-//todo
-
 ## def copy_block(self, frame_other, block_size, other_x, other_y, this_x, this_y):
 
-//todo
-
-
+A cost efficient method of copying a block from one image to another given a vector and two images
