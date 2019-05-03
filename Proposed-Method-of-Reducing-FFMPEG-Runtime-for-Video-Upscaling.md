@@ -6,7 +6,7 @@ Currently, Video2x / Dandere2x upscales a video frame by frame, and at the end o
 
 # Method:
 
-Rather than creating the video all in one go, have FFMPEG compress the frames during runtime into 240-frame video segments. Let N be the number of frames of a total of video, and at the end, we'll result in N / 240 videos. At the end of runtime, all N / 240 video files are concatenated into one video file. 
+Rather than encoding a video all in one go, have FFMPEG compress the frames during runtime into 240-frame video segments. Let N be the number of frames of a total of video, and at the end, we'll result in N / 240 videos. At the end of runtime, all N / 240 video files are concatenated into one video file. 
 
 # Advantages / Disadvantages
 
