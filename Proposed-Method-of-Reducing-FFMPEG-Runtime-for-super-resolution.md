@@ -1,26 +1,23 @@
 # Abstract:
 
 
-Currently, Video2x / Dandere2x upscales a video frame by frame, and at the end of runtime, merges them back into a video. In this post, I propose a makeshift idea on how to decrease the runtime while increasing hard-drive space.
+Currently, Video2x / Dandere2x upscales a video frame by frame, and at the end of runtime, compressed them into a video using FFMPEG. In this post, I propose a makeshift solution on how to decrease the over-all runtime, decreasing hard-drive usage during runtime, but potentially increasing the resulting video's filesize. 
 
 
 # Method:
 
-Rather than creating the video all in one go, have FFMPEG compress the frames during runtime into 240-frame video segments. Let N be the number of frames of a total of video, in the end, we'll result in N / 240 videos.
-
-Rather than processing all N frames at the end, one just needs to concatenate N / 240 videos into one file.
+Rather than creating the video all in one go, have FFMPEG compress the frames during runtime into 240-frame video segments. Let N be the number of frames of a total of video, and at the end, we'll result in N / 240 videos. At the end of runtime, all N / 240 video files are concatenated into one video file. 
 
 # Advantages / Disadvantages
 
 
 # Advantages
 
-- The main advantage I can postulate is a decrease in hard-drive space during runtime. After a set of 240 frames is compressed into a file, those 240 frames can be deleted.
+- Faster overall runtime (for GPU users) as much of AI super-scaling is waiting for the GPU to compute a frame. 
 
-- Faster overall runtime
+- A decrease in hard-drive usage during runtime, as once a set of 240 frames is compressed into a video, the raw frames *can* be deleted (this is optional). 
+
 
 # Disadvantages
 
-- Potentially larger file sizes for output video, but tbh I can't imagine it to be much. Worst-case upper bound in space loss when compared to doing it in one run is the equivalent of adding 1 keyframe every 240 frames. 
-
-- Re-iterating, worst case for an increase in file size is N / 240 keyframes. 
+- Potentially larger file sizes for output video, but tbh I can't imagine it to be much. Worst-case upper bound in space loss when compared one continuous video is the equivalent of adding 1 keyframe every 240 frames. Re-iterating, worst case for an increase in file size is N / 240 keyframes. 
