@@ -15,7 +15,7 @@ Rather than encoding a video all in one go, have FFMPEG compress the frames duri
 
 - Faster overall runtime (for GPU users) as much of AI super-scaling is waiting for the GPU to compute a frame. 
 
-- A decrease in hard-drive usage during runtime, as once a set of 240 frames is compressed into a video, the raw frames *can* be deleted (this is optional). 
+- (optional )A decrease in hard-drive usage during runtime, as once a set of 240 frames is compressed into a video, the raw frames *can* be deleted.
 
 
 ## Disadvantages
