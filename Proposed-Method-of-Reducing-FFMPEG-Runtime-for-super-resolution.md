@@ -11,13 +11,13 @@ Rather than creating the video all in one go, have FFMPEG compress the frames du
 # Advantages / Disadvantages
 
 
-# Advantages
+## Advantages
 
 - Faster overall runtime (for GPU users) as much of AI super-scaling is waiting for the GPU to compute a frame. 
 
 - A decrease in hard-drive usage during runtime, as once a set of 240 frames is compressed into a video, the raw frames *can* be deleted (this is optional). 
 
 
-# Disadvantages
+## Disadvantages
 
 - Potentially larger file sizes for output video, but tbh I can't imagine it to be much. Worst-case upper bound in space loss when compared one continuous video is the equivalent of adding 1 keyframe every 240 frames. Re-iterating, worst case for an increase in file size is N / 240 keyframes. 
