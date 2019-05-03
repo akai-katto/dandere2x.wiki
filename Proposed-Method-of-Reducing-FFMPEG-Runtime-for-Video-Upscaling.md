@@ -1,7 +1,7 @@
 # Abstract:
 
 
-Currently, Video2x / Dandere2x upscales a video frame by frame, and at the end of runtime, compressed them into a video using FFMPEG. In this post, I propose a makeshift solution on how to decrease the over-all runtime, decreasing hard-drive usage during runtime, but potentially increasing the resulting video's filesize. 
+Currently, Video2x / Dandere2x upscales a video frame by frame, and at the end of runtime, then compresses the frames into a video using FFMPEG. In this post, I propose a makeshift solution on how to decrease the over-all runtime, decreasing hard-drive usage during runtime, but potentially increasing the resulting video's filesize. 
 
 
 # Method:
