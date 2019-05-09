@@ -31,4 +31,8 @@ A quick summery on how to development dandere2x
 
 ![alt text](https://i.imgur.com/c9bGwv8.png)
 
+# Step 6: replace the rest of the directories (waifu2x_caffe, ffmpeg, etc) with your locations
+
+![alt text](https://i.imgur.com/3bfokGO.png)
+
 
