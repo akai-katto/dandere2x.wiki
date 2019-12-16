@@ -1,6 +1,6 @@
 # Abstract
 
-This is a quick tutorial of how to run python directly through python, rather than using the pyinstaller executable.
+This is a quick tutorial of how to run dandere2x directly through python, rather than using a pyinstaller made executable.
 
 # Requirements
 
