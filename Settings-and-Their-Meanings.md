@@ -10,8 +10,12 @@ For dandere2x, block sizes are dictated in pixels. The smaller the block size, t
 
 ![Black Box: 30x30 block. Red Box: 60x60 block](https://i.imgur.com/KpCgRmw.png)
 
+Image:
+```
 Black box: 30x30 block in a 1080p image.
 Red Box: 60x60 block in a 1080p image.
+```
+
 
 The way Dandere2x works, the smaller the block size, the slower the process takes. This stems from the fact that 'bled pixels' are added to compensate for the neural network creating a bleeding effect. The developer **highly** recommends the block size does not go below 15 and keeps it at 20 himself. 
 
@@ -20,9 +24,8 @@ The way Dandere2x works, the smaller the block size, the slower the process take
 Since dandere2x works by 'recycling' blocks from previous frames, dandere2x uses 'image quality' as a metric of how acceptable a previous block has to be for it to be recycled. It does this by creating a compressed image based on a value between 1-100, similar to how photoshops quality slider works. If a block is matched with a previous frames block, and the match looks better than the 'compressed image-quality' block, the block is kept. 
 
 
-Image: Photoshop Quality Slider, which is very similar to how Dandere2x's image compression works. 
-
 ![](https://i.imgur.com/kbEX7UR.png)
+Image: Photoshop Quality Slider, which is very similar to how Dandere2x's image compression works. 
 
 Another way to articulate this is:
 
