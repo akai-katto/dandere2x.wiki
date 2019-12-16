@@ -6,7 +6,7 @@ Dandere2x primarily works via matching blocks between images, mostly through I-F
 
 Block size refers to how big blocks should be in compression. In the image above, the block for the 'I-frame' is 3x1 Pacman-balls in size, while the furthest right 'I-frame' is 1x1 Pacman-balls in size.
 
-For dandere2x, block sizes are dictated in pixels. The smaller the block size, the better the results, but the exponentially gets slower the smaller it gets. The larger the block size, the worse the results, but is generally much faster.
+For dandere2x, block sizes are dictated in pixels. The smaller the block size, the better the results, but exponentially gets slower the smaller it gets. The larger the block size, the worse the results, but is generally much faster.
 
 ![Black Box: 30x30 block. Red Box: 60x60 block](https://i.imgur.com/KpCgRmw.png)
 
